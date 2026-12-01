@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Coo Courier</title>
+<style>
+	:root { --paper: #fffaf0; --back: #f3e8cf; --ink: #2b2033; }
+	@media (prefers-color-scheme: dark) {
+		:root { --paper: #2b2338; --back: #1b1624; --ink: #f3e8cf; }
+	}
+	body { margin: 0; padding: 24px 16px; background: var(--back); color: var(--ink);
+		font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+	main { max-width: 680px; margin: 0 auto; padding: 24px; background: var(--paper);
+		border: 3px solid var(--ink); border-radius: 20px; }
+	h1 { margin-top: 0; font-size: 28px; line-height: 1.25; }
+	h2 { margin-top: 24px; font-size: 20px; }
+</style>
+</head>
+<body>
+<main>
+	<h1>Coo Courier – Privacy Policy</h1>
+	<p>Effective date: December 1, 2026</p>
+
+	<h2>No data collection</h2>
+	<p>Coo Courier does not collect, store on any server, or share any personal data. It has no accounts,
+		no ads, no in-app purchases and no analytics, and it works without an internet connection.</p>
+
+	<h2>Data on your device</h2>
+	<p>Your game progress and settings are saved only on your device. They are never sent anywhere.
+		You can delete them at any time by clearing the app’s storage or uninstalling the game.</p>
+
+	<h2>Permissions</h2>
+	<p>The game uses only the vibration permission. You can turn vibration off in the game settings.</p>
+
+	<h2>Children</h2>
+	<p>The game does not collect personal data from anyone, including children.</p>
+
+	<h2>Changes</h2>
+	<p>Any changes to this policy will be published on this page.</p>
+
+	<h2>Contact</h2>
+	<p>Questions about this policy can be sent using the developer contact details on the game’s
+		Google Play page.</p>
+</main>
+</body>
+</html>
